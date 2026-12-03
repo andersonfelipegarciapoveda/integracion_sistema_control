@@ -1,9 +1,8 @@
-
-def verificar_presion(psi):
+def verificar_presion(presion_psi):
     """Verifica si la presión alcanza un nivel crítico."""
     print("Analizando transductor de presión...")
 
-    if psi >= 45.0:
+    if presion_psi >= 45.0:
         print("Estado crítico: Presión alta detectada en el lazo.")
     else:
         print("Presión dentro del rango de supervisión.")
@@ -13,8 +12,8 @@ def ejecutar_escenario_presion():
     """Ejecuta una simulación lógica de presión."""
     presion = 1.5
 
-    for lectura in range(10):
-        print(f"\nLectura {lectura + 1}: {presion:.2f} PSI")
+    for numero_lectura in range(10):
+        print(f"\nLectura {numero_lectura + 1}: {presion:.2f} PSI")
 
         if presion >= 6.0:
             print("CRÍTICO: Umbral alcanzado. Detener simulación.")
@@ -34,9 +33,11 @@ def ejecutar_escenario_presion():
 
     return presion
 
-def obtener_estado_presion(psi):
+
+def obtener_estado_presion(presion_psi):
     """Devuelve el estado de supervisión de presión."""
 
-    if psi >= 45.0:
+    if presion_psi >= 45.0:
         return "CRITICO"
+
     return "NORMAL"
