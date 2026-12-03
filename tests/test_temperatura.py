@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-=======
-
->>>>>>> origin/develop
 import unittest
 
 from modulos.filtrado_termico import (
@@ -30,11 +26,3 @@ class TestFiltradoTermico(unittest.TestCase):
         resultado = filtrar_ruido_termico()
 
         self.assertTrue(len(resultado) > 0)
-
-
-if __name__ == "__main__":
-<<<<<<< HEAD
-    unittest.main()
-=======
-    unittest.main()
->>>>>>> origin/develop

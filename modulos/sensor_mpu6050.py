@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-=======
-
->>>>>>> origin/develop
 from datos.diccionario_registros import REGISTRO_MPU
 
 
@@ -26,10 +22,3 @@ def mostrar_registros():
     """Muestra los primeros tres registros disponibles."""
 
     print("Mapa de registros del MPU6050")
-
-    for direccion in list(REGISTRO_MPU.keys())[:3]:
-<<<<<<< HEAD
-        print(direccion, "->", REGISTRO_MPU[direccion])
-=======
-        print(direccion, "->", REGISTRO_MPU[direccion])
->>>>>>> origin/develop

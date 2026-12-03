@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-=======
-
->>>>>>> origin/develop
 from modulos.control_presion import (
     verificar_presion,
     ejecutar_escenario_presion
@@ -31,11 +27,3 @@ def main():
     mostrar_resultados()
 
     print("\n===== EJECUCIÓN FINALIZADA =====")
-
-
-if __name__ == "__main__":
-<<<<<<< HEAD
-    main()
-=======
-    main()
->>>>>>> origin/develop
