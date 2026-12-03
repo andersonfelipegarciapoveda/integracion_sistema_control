@@ -27,3 +27,6 @@ def main():
     mostrar_resultados()
 
     print("\n===== EJECUCIÓN FINALIZADA =====")
+
+    if __name__ == "__main__":
+        main()
