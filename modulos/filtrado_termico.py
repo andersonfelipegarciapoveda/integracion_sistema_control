@@ -1,7 +1,4 @@
-
-TEMPERATURAS_CALDERA = [
-    110.5, 112.3, 115.8, 111.2, 118.4
-] * 2000
+TEMPERATURAS_CALDERA = [110.5, 112.3, 115.8, 111.2, 118.4] * 2000
 
 
 def filtrar_ruido_termico():

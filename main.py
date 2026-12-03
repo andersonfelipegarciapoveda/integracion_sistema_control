@@ -1,17 +1,13 @@
 from modulos.control_presion import (
+    ejecutar_escenario_presion,
     verificar_presion,
-    ejecutar_escenario_presion
 )
-
-from modulos.sensor_mpu6050 import (
-    consultar_registro,
-    mostrar_registros
-)
-
 from modulos.filtrado_termico import mostrar_resultados
+from modulos.sensor_mpu6050 import consultar_registro, mostrar_registros
 
 
-def main():
+def ejecutar_sistema():
+    """Ejecuta los módulos integrados del sistema de control."""
 
     print("\n===== SISTEMA INTEGRADO DE CONTROL =====")
 
@@ -28,5 +24,6 @@ def main():
 
     print("\n===== EJECUCIÓN FINALIZADA =====")
 
-    if __name__ == "__main__":
-        main()
+
+if __name__ == "__main__":
+    ejecutar_sistema()

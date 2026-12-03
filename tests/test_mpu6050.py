@@ -2,18 +2,22 @@ import unittest
 
 from modulos.sensor_mpu6050 import consultar_registro
 
+
 class TestMPU6050(unittest.TestCase):
-
     def test_registro_existente(self):
-        resultado = consultar_registro("0x3B")
+        datos_registro = consultar_registro("0x3B")
 
-        self.assertIsNotNone(resultado)
+        self.assertIsNotNone(datos_registro)
         self.assertEqual(
-            resultado["register_name"],
-            "ACCEL_XOUT_H"
+            datos_registro["nombre_registro"],
+            "ACCEL_XOUT_H",
         )
 
     def test_registro_inexistente(self):
-        resultado = consultar_registro("0x99")
+        datos_registro = consultar_registro("0x99")
 
-        self.assertIsNone(resultado)
+        self.assertIsNone(datos_registro)
+
+
+if __name__ == "__main__":
+    unittest.main()
