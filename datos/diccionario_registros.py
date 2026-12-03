@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+
+>>>>>>> origin/develop
 REGISTRO_MPU = {
     "0x3B": {
         "register_name": "ACCEL_XOUT_H",
@@ -14,4 +18,8 @@ REGISTRO_MPU = {
         "bit_mask": 0x40,
         "sampling_rate": 100
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> origin/develop

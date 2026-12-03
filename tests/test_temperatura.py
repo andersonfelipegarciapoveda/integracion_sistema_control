@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+
+>>>>>>> origin/develop
 import unittest
 
 from modulos.filtrado_termico import (
@@ -29,4 +33,8 @@ class TestFiltradoTermico(unittest.TestCase):
 
 
 if __name__ == "__main__":
+<<<<<<< HEAD
     unittest.main()
+=======
+    unittest.main()
+>>>>>>> origin/develop

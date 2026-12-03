@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+
+>>>>>>> origin/develop
 import unittest
 
 from modulos.sensor_mpu6050 import consultar_registro
@@ -21,4 +25,8 @@ class TestMPU6050(unittest.TestCase):
 
 
 if __name__ == "__main__":
+<<<<<<< HEAD
     unittest.main()
+=======
+    unittest.main()
+>>>>>>> origin/develop
